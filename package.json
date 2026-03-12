@@ -1,0 +1,10 @@
+{
+    "name": "yxk-ai-ts-delegate",
+    "version": "1.0.0",
+    "description": "PuerTS Type-Safe Delegate System",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "tsc && node dist/examples/YXKGameDemo.js"
+    }
+}
